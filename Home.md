@@ -36,10 +36,6 @@ A aplicação segue uma divisão clara de responsabilidades:
 | **Atividade 5** | Limite de WIP (*Work in Progress*) com bloqueio HTTP 409. | `CardController.ts`, `errors.ts` |
 | **Atividade 6** | Prevenção de cartões com títulos duplicados na mesma coluna (409 Conflict). | `CardRepository.ts`, `CardController.ts` |
 | **Atividade 7** | Criação dinâmica de novas colunas com limite de WIP opcional via `POST /columns`. | `Board.ts`, `BoardController.ts`, `index.ejs` |
-| **Atividade 8** | Página dedicada de visualização de detalhes do cartão (`GET /cards/:id`). | `CardController.ts`, `show.ejs`, `cardView.ts` |
-| **Atividade 9** | Busca global de cartões por termo com filtro *case-insensitive* (`GET /cards/search`). | `CardController.ts`, `search.ejs` |
-| **Atividade 10**| Desacoplamento arquitetural aplicando Princípio de Inversão de Dependência. | `ColumnChecker.ts`, `BoardColumnChecker.ts` |
-| **Atividade 11**| Suporte e isolamento de múltiplos quadros (`/boards/:boardId`). | `BoardRepository.ts`, `routes.ts`, `index.ejs` |
 
 ---
 
