@@ -84,3 +84,38 @@ All files              |     100 |      100 |     100 |     100 |
   errors.ts            |     100 |      100 |     100 |     100 |                   
   http.ts              |     100 |      100 |     100 |     100 |                   
 -----------------------|---------|----------|---------|---------|-------------------
+
+
+💻 Como Instalar e Executar Localmente
+Pré-requisitos
+
+    [Node.js](https://nodejs.org/?utm_source=gemini) versão 18 ou superior
+
+    Gerenciador de dependências npm
+
+Instruções Passo a Passo
+
+    Clonar o repositório:
+    Bash
+
+    git clone [https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git](https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git)
+    cd NOME-DO-REPOSITORIO
+
+    Instalar os pacotes necessários:
+    Bash
+
+    npm install
+
+    Iniciar a aplicação em modo de desenvolvimento:
+    Bash
+
+    npm run dev
+
+    Acessar a interface gráfica:
+    Abra o navegador web e navegue até [http://localhost:3000](http://localhost:3000/?utm_source=gemini).
+
+📽️ Apresentação em Vídeo
+
+A demonstração prática gravada em vídeo — cobrindo o percurso pelas atividades implementadas, navegação no código-fonte pelo VS Code e validação da suíte de testes — pode ser acessada no link a seguir:
+
+    🔗 [Vídeo da Resolução do Projeto Kanban](https://www.google.com/search?q=COLOQUE_O_LINK_DO_SEU_VIDEO_AQUI&utm_source=gemini)
