@@ -54,8 +54,9 @@ npm test
 # Executar a verificação com relatório de cobertura
 npm run test:coverage
 
+---
 
-Relatório de Cobertura Almejado:
+## 🧪 Suíte de Testes e Relatório de Cobertura
 
 -----------------------|---------|----------|---------|---------|-------------------
 File                   | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
