@@ -1,16 +1,9 @@
-# 📌 Documentação do Projeto: Kanban MVC em TypeScript
+## Kanban MVC em TypeScript
 
 Aplicação web de gerenciamento de tarefas no estilo **Kanban** desenvolvida em **TypeScript** com **Express**, estruturada sob o padrão arquitetural **MVC (Model-View-Controller)**, com desacoplamento via **Ports & Adapters (Inversão de Dependência)**, aderência ao padrão **Post/Redirect/Get (PRG)** e suíte de testes automatizados com **100% de cobertura**.
 
 ---
 
-## 🚀 Tecnologias Utilizadas
-
-- **Linguagem:** [TypeScript](https://www.typescriptlang.org/) (ESM nativo)
-- **Backend / Servidor:** [Node.js](https://nodejs.org/) com [Express](https://expressjs.com/)
-- **Camada de Visão (View):** [EJS](https://ejs.co/) (Embedded JavaScript) estilizado com [Tailwind CSS](https://tailwindcss.com/)
-- **Testes Automatizados:** [Vitest](https://vitest.dev/) com provedor de cobertura `@vitest/coverage-v8`
-- **Testes de Integração HTTP:** [Supertest](https://github.com/ladjs/supertest)
 
 ---
 
